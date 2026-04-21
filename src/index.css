@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-bright: #39383e;
+  --color-surface: #131318;
+  --color-on-error: #690005;
+  --color-on-tertiary-fixed-variant: #6b00b0;
+  --color-secondary-fixed-dim: #fface8;
+  --color-surface-container-highest: #35343a;
+  --color-on-surface: #e4e1e9;
+  --color-surface-dim: #131318;
+  --color-surface-container-lowest: #0e0e13;
+  --color-on-primary: #00373a;
+  --color-on-primary-fixed-variant: #004f53;
+  --color-on-tertiary-fixed: #2d004f;
+  --color-on-primary-fixed: #002022;
+  --color-secondary: #fface8;
+  --color-outline-variant: #3a494b;
+  --color-surface-variant: #35343a;
+  --color-error: #ffb4ab;
+  --color-inverse-on-surface: #303035;
+  --color-background: #131318;
+  --color-on-secondary-fixed: #3a0033;
+  --color-on-primary-container: #006b71;
+  --color-on-background: #e4e1e9;
+  --color-on-error-container: #ffdad6;
+  --color-on-tertiary: #4b007e;
+  --color-tertiary: #fff5ff;
+  --color-surface-container-high: #2a292f;
+  --color-tertiary-fixed: #f1daff;
+  --color-primary-container: #00f3ff;
+  --color-on-secondary-container: #520049;
+  --color-surface-container: #1f1f24;
+  --color-on-surface-variant: #b9cacb;
+  --color-inverse-surface: #e4e1e9;
+  --color-secondary-fixed: #ffd7f0;
+  --color-outline: #849495;
+  --color-tertiary-fixed-dim: #dfb7ff;
+  --color-inverse-primary: #00696f;
+  --color-on-tertiary-container: #8f00e9;
+  --color-primary-fixed: #6ff6ff;
+  --color-on-secondary-fixed-variant: #840076;
+  --color-tertiary-container: #edd2ff;
+  --color-error-container: #93000a;
+  --color-secondary-container: #ff24e4;
+  --color-primary-fixed-dim: #00dce6;
+  --color-surface-container-low: #1b1b20;
+  --color-on-secondary: #5e0053;
+  --color-primary: #e3fdff;
+  --color-surface-tint: #00dce6;
+
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-body-md: "Spline Sans", sans-serif;
+  --font-body-lg: "Spline Sans", sans-serif;
+  --font-display-x-o: "Space Grotesk", sans-serif;
+  --font-label-bold: "Space Grotesk", sans-serif;
+  --font-headline-lg: "Space Grotesk", sans-serif;
+
+  --spacing-unit: 4px;
+  --spacing-grid-gap: 12px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-xl: 40px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(31, 31, 36, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .neon-glow-cyan {
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.7), 0 0 20px rgba(0, 243, 255, 0.4);
+  }
+  .neon-glow-pink {
+    text-shadow: 0 0 10px rgba(255, 36, 228, 0.7), 0 0 20px rgba(255, 36, 228, 0.4);
+  }
+  .bloom-cyan {
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.3), inset 0 0 5px rgba(0, 243, 255, 0.2);
+  }
+  .bloom-pink {
+    box-shadow: 0 0 15px rgba(255, 36, 228, 0.3), inset 0 0 5px rgba(255, 36, 228, 0.2);
+  }
+
+  .text-headline-md { font-size: 24px; line-height: 32px; font-weight: 600; }
+  .text-body-md { font-size: 16px; line-height: 24px; font-weight: 400; }
+  .text-body-lg { font-size: 18px; line-height: 28px; font-weight: 400; }
+  .text-display-x-o { font-size: 80px; line-height: 100%; letter-spacing: -0.05em; font-weight: 700; }
+  .text-label-bold { font-size: 14px; line-height: 20px; letter-spacing: 0.05em; font-weight: 600; }
+  .text-headline-lg { font-size: 32px; line-height: 40px; font-weight: 700; }
+}
